@@ -38,3 +38,21 @@ Thumbs.db
 
 # Project config
 project.json
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Credentials and private keys
+*.p12
+*.pfx
+*.pem
+*.key
+
+# Local logs
+*.log
+
+# Temporary files
+*.tmp
+*.bak
