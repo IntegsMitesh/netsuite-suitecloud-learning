@@ -1,0 +1,6 @@
+
+<usereventscript scriptid="customscript_hello_world_ue">
+    <name>Hello World User Event</name>
+    <scriptfile>[/SuiteScripts/hello_world_ue.js]</scriptfile>
+    <description>My first SuiteScript 2.1 User Event Script</description>
+</usereventscript>
